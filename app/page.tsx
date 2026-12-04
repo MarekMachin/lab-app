@@ -17,7 +17,7 @@ export default function Home() {
       </Suspense>
 
       <p style={{ marginTop: 32 }}>
-        Reload the page and the time changes. Then open <a href="/api/time">/api/time</a>.
+        Reload the page and the time changes. Then open <a href="/api/time">/api/time</a>. ugabuga123test
       </p>
     </main>
   );
